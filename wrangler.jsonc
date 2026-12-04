@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Keep this name: your greenbags.co.in route is attached to this Worker.
+  "name": "frosty-tree-1cdf",
+  "compatibility_date": "2026-11-18",
+
+  // Serve everything in ./public as-is (public/index.html is the landing page).
+  "assets": {
+    "directory": "./public"
+  },
+
+  // "*greenbags.co.in/*" (no dot after the *) covers greenbags.co.in AND www.greenbags.co.in.
+  "routes": [
+    { "pattern": "*greenbags.co.in/*", "zone_name": "greenbags.co.in" }
+  ]
+}
